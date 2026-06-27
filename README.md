@@ -276,4 +276,3 @@ It demonstrates not only how to develop an application but also how to deploy, a
 
 ---
 
-## ⭐ If you found this project interesting, consider giving it a Star!

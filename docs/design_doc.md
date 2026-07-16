@@ -42,6 +42,3 @@ This is not an ML project. Evidence of working infrastructure instead:
 - [ ] GitHub Actions workflow validates on push
 - [ ] Deployment script output logged
 
-## What I Learned This Week
-(Fill this in at the end of Week 1)
-- ...
